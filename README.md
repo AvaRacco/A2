@@ -1,4 +1,4 @@
-# This is a Pocket Planner!
+# This is Pocket Planner!
 
 On here you can make a to-do list, categorize the items in it by highlight, and check them off once their done.
 
