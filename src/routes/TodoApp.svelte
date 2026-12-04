@@ -79,7 +79,7 @@
 <form onsubmit={addItem} class="createItem">
 
 <!---------- Where the user puts properties in to get submitted -->
-    <p class="instructions">Add item here:</p>
+    <h2 class="instructions">Add item here:</h2>
     <div class="properties">
         <input type="text" name="todo-item" id="todo-item" bind:value={todoItem}>
     <script>…</script>
@@ -96,7 +96,7 @@
     </div>
     
 <!---------- The highlighting (radio buttons and then the submit button) -->
-    <p class="instructions">Choose highlight to categorize:</p>
+    <h2 class="instructions">Choose highlight to categorize:</h2>
     <div class="radio">
 
         <div class="btnLabel">
@@ -128,7 +128,7 @@
 <!---------- Actual to do list and all the things added to each submission -->
 <div class="todo-list">
 
-    <h2>Your to do list:</h2>
+    <h3>Your to do list:</h3>
     <ul>
         {#each todoList as item, index}
             <li class="{item.category}">
@@ -180,12 +180,14 @@
         align-items: center;
         max-width: 800px;
     }
+
     li span span {
         display: block;
         font-family: 'Oswald', sans-serif;
         font-size: 1rem;
         font-weight: normal;
     }
+
     .important {
         background-color: rgb(255, 217, 0);
         padding-left: 1vw;
@@ -218,7 +220,7 @@
             font-size: 1rem;
             
         }
-        h2 {
+        h3 {
             padding-top: 3vw;
             padding-bottom: 1vw;
             margin-bottom: 0;
@@ -276,6 +278,10 @@
     .properties {
         display: flex;
         flex-direction: column;
+    }
+    
+    .dateTime {
+        padding-top: .8vw;
     }
 
     /* Media Queries ------------------------------ */
